@@ -1,0 +1,32 @@
+# Stock Pattern Alert Bot - Production Dependencies
+# For Railway deployment
+
+# Core Data & Analysis
+pandas>=2.0.0
+numpy>=1.23.0,<1.24.0  # Constrained for numba compatibility
+scipy>=1.11.0
+yfinance>=0.2.28
+
+# Backtesting & Technical Analysis
+vectorbt>=0.26.0
+numba>=0.56.0  # Requires numpy<1.24
+
+# Database (Supabase)
+supabase>=2.0.0
+
+# Telegram Bot
+python-telegram-bot>=21.0
+
+# Payments (Stripe via Telegram)
+stripe>=5.0.0
+
+# Scheduling
+APScheduler>=3.10.0,<3.11  # 3.11+ has API changes
+
+# Timezone handling
+pytz>=2023.3
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+requests>=2.28.0

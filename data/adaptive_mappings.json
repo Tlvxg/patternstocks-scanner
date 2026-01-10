@@ -1,0 +1,702 @@
+{
+  "AAPL": {
+    "best_strategy": "bearish_engulfing",
+    "robustness_score": 85.1,
+    "confidence": "high",
+    "oos_win_rate": 0.6666666666666666,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:52:54.717375",
+    "all_scores": [
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "AAPL",
+        "win_rate": 0.6956521739130435,
+        "total_trades": 23,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.02404482653843254,
+        "period_consistency": 0.6,
+        "robustness_score": 85.1,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "volume_breakout",
+        "symbol": "AAPL",
+        "win_rate": 0.8333333333333335,
+        "total_trades": 12,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.23903719737053086,
+        "period_consistency": 1.0,
+        "robustness_score": 65,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "AAPL",
+        "win_rate": 0.5238095238095238,
+        "total_trades": 21,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.0581686539581277,
+        "period_consistency": 0.6,
+        "robustness_score": 53.2,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "AAPL",
+        "win_rate": 0.625,
+        "total_trades": 25,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 0,
+        "noise_delta": 0.05071494081155914,
+        "period_consistency": 0.6,
+        "robustness_score": 51.6,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "volume_spike",
+        "symbol": "AAPL",
+        "win_rate": 0.4444444444444444,
+        "total_trades": 9,
+        "oos_win_rate": 1.0,
+        "noise_robust": 0,
+        "noise_delta": 0.037037037037037035,
+        "period_consistency": 0.25,
+        "robustness_score": 51.2,
+        "confidence": "medium"
+      }
+    ]
+  },
+  "NVDA": {
+    "best_strategy": "hammer",
+    "robustness_score": 95.3,
+    "confidence": "high",
+    "oos_win_rate": 0.6666666666666666,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:53:39.503575",
+    "all_scores": [
+      {
+        "strategy_name": "hammer",
+        "symbol": "NVDA",
+        "win_rate": 0.75,
+        "total_trades": 24,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.11583126631750928,
+        "period_consistency": 1.0,
+        "robustness_score": 95.3,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "NVDA",
+        "win_rate": 0.8235294117647058,
+        "total_trades": 18,
+        "oos_win_rate": 1.0,
+        "noise_robust": 1,
+        "noise_delta": -0.206878033864618,
+        "period_consistency": 0.6,
+        "robustness_score": 90.0,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "inverse_head_and_shoulders",
+        "symbol": "NVDA",
+        "win_rate": 0.6363636363636364,
+        "total_trades": 12,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.17492692492692485,
+        "period_consistency": 1.0,
+        "robustness_score": 68.8,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "NVDA",
+        "win_rate": 0.75,
+        "total_trades": 24,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.0721867829452969,
+        "period_consistency": 1.0,
+        "robustness_score": 65,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "volume_breakout",
+        "symbol": "NVDA",
+        "win_rate": 0.7272727272727273,
+        "total_trades": 11,
+        "oos_win_rate": 1.0,
+        "noise_robust": 0,
+        "noise_delta": 0.10280583613916938,
+        "period_consistency": 0.75,
+        "robustness_score": 63.8,
+        "confidence": "medium"
+      }
+    ]
+  },
+  "MSFT": {
+    "best_strategy": "doji",
+    "robustness_score": 91.7,
+    "confidence": "high",
+    "oos_win_rate": 0.7777777777777777,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:54:30.625639",
+    "all_scores": [
+      {
+        "strategy_name": "doji",
+        "symbol": "MSFT",
+        "win_rate": 0.6341463414634146,
+        "total_trades": 41,
+        "oos_win_rate": 0.7777777777777777,
+        "noise_robust": 1,
+        "noise_delta": -0.06326834440203744,
+        "period_consistency": 0.8,
+        "robustness_score": 91.7,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "MSFT",
+        "win_rate": 0.68,
+        "total_trades": 25,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.1682457810114356,
+        "period_consistency": 0.6,
+        "robustness_score": 84.3,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "MSFT",
+        "win_rate": 0.6428571428571429,
+        "total_trades": 14,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.1877457285065981,
+        "period_consistency": 0.6666666666666666,
+        "robustness_score": 84.1,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "MSFT",
+        "win_rate": 0.56,
+        "total_trades": 26,
+        "oos_win_rate": 0.8333333333333334,
+        "noise_robust": 0,
+        "noise_delta": 0.07945385659606075,
+        "period_consistency": 0.6,
+        "robustness_score": 53.0,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "MSFT",
+        "win_rate": 0.631578947368421,
+        "total_trades": 20,
+        "oos_win_rate": 0.3333333333333333,
+        "noise_robust": 1,
+        "noise_delta": -0.024994929310973024,
+        "period_consistency": 0.6,
+        "robustness_score": 51.6,
+        "confidence": "low"
+      }
+    ]
+  },
+  "SPY": {
+    "best_strategy": "bearish_engulfing",
+    "robustness_score": 62.6,
+    "confidence": "medium",
+    "oos_win_rate": 0.611111111111111,
+    "noise_robust": 0,
+    "updated": "2026-01-07T03:55:06.287847",
+    "all_scores": [
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "SPY",
+        "win_rate": 0.7272727272727273,
+        "total_trades": 22,
+        "oos_win_rate": 0.611111111111111,
+        "noise_robust": 0,
+        "noise_delta": 0.03149649112497399,
+        "period_consistency": 0.8,
+        "robustness_score": 62.6,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "double_bottom",
+        "symbol": "SPY",
+        "win_rate": 0.6206896551724138,
+        "total_trades": 30,
+        "oos_win_rate": 0.3333333333333333,
+        "noise_robust": 1,
+        "noise_delta": -0.2718851727018697,
+        "period_consistency": 0.8,
+        "robustness_score": 56.0,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "inverse_head_and_shoulders",
+        "symbol": "SPY",
+        "win_rate": 0.6666666666666665,
+        "total_trades": 16,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.12852234911058424,
+        "period_consistency": 0.6,
+        "robustness_score": 53.3,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "SPY",
+        "win_rate": 0.55,
+        "total_trades": 20,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.07965779802381118,
+        "period_consistency": 0.6,
+        "robustness_score": 47.5,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "SPY",
+        "win_rate": 0.5833333333333334,
+        "total_trades": 25,
+        "oos_win_rate": 0.3333333333333333,
+        "noise_robust": 1,
+        "noise_delta": -0.02582175247991292,
+        "period_consistency": 0.4,
+        "robustness_score": 44.2,
+        "confidence": "low"
+      }
+    ]
+  },
+  "GOOGL": {
+    "best_strategy": "double_bottom",
+    "robustness_score": 100,
+    "confidence": "high",
+    "oos_win_rate": 1.0,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:55:55.428641",
+    "all_scores": [
+      {
+        "strategy_name": "double_bottom",
+        "symbol": "GOOGL",
+        "win_rate": 0.7142857142857143,
+        "total_trades": 21,
+        "oos_win_rate": 1.0,
+        "noise_robust": 1,
+        "noise_delta": -0.10424320267315446,
+        "period_consistency": 1.0,
+        "robustness_score": 100,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "GOOGL",
+        "win_rate": 0.7727272727272727,
+        "total_trades": 22,
+        "oos_win_rate": 0.8333333333333334,
+        "noise_robust": 1,
+        "noise_delta": -0.07151773899429492,
+        "period_consistency": 0.8,
+        "robustness_score": 95.0,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "doji",
+        "symbol": "GOOGL",
+        "win_rate": 0.6764705882352942,
+        "total_trades": 35,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.07190275340049601,
+        "period_consistency": 1.0,
+        "robustness_score": 94.2,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "GOOGL",
+        "win_rate": 0.65,
+        "total_trades": 21,
+        "oos_win_rate": 0.75,
+        "noise_robust": 1,
+        "noise_delta": -0.07756682168581486,
+        "period_consistency": 0.8,
+        "robustness_score": 92.5,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "GOOGL",
+        "win_rate": 0.6666666666666665,
+        "total_trades": 19,
+        "oos_win_rate": 1.0,
+        "noise_robust": 1,
+        "noise_delta": -0.08081688322505398,
+        "period_consistency": 0.6,
+        "robustness_score": 88.3,
+        "confidence": "high"
+      }
+    ]
+  },
+  "AMD": {
+    "best_strategy": "double_top",
+    "robustness_score": 87.4,
+    "confidence": "high",
+    "oos_win_rate": 1.0,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:57:03.733815",
+    "all_scores": [
+      {
+        "strategy_name": "double_top",
+        "symbol": "AMD",
+        "win_rate": 0.6470588235294117,
+        "total_trades": 17,
+        "oos_win_rate": 1.0,
+        "noise_robust": 1,
+        "noise_delta": -0.1743315508021389,
+        "period_consistency": 0.6,
+        "robustness_score": 87.4,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "AMD",
+        "win_rate": 0.5294117647058824,
+        "total_trades": 18,
+        "oos_win_rate": 0.75,
+        "noise_robust": 1,
+        "noise_delta": -0.020940968980184715,
+        "period_consistency": 0.5,
+        "robustness_score": 79.0,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "volume_spike",
+        "symbol": "AMD",
+        "win_rate": 0.7142857142857143,
+        "total_trades": 7,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -1.1102230246251565e-16,
+        "period_consistency": 0.5,
+        "robustness_score": 52.5,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "volume_breakout",
+        "symbol": "AMD",
+        "win_rate": 0.5333333333333333,
+        "total_trades": 15,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": 0.00711880711880708,
+        "period_consistency": 0.6,
+        "robustness_score": 36.7,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "AMD",
+        "win_rate": 0.45454545454545453,
+        "total_trades": 22,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": 0.0014683779846324518,
+        "period_consistency": 0.2,
+        "robustness_score": 25.0,
+        "confidence": "not_recommended"
+      }
+    ]
+  },
+  "TSLA": {
+    "best_strategy": "bullish_engulfing",
+    "robustness_score": 72.0,
+    "confidence": "low",
+    "oos_win_rate": 0.5,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:57:48.762391",
+    "all_scores": [
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "TSLA",
+        "win_rate": 0.8235294117647058,
+        "total_trades": 17,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.3381532701223552,
+        "period_consistency": 1.0,
+        "robustness_score": 72.0,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "TSLA",
+        "win_rate": 0.631578947368421,
+        "total_trades": 20,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.12291125913416934,
+        "period_consistency": 0.4,
+        "robustness_score": 53.6,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "TSLA",
+        "win_rate": 0.52,
+        "total_trades": 25,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 0,
+        "noise_delta": 0.04525105552883324,
+        "period_consistency": 0.4,
+        "robustness_score": 51.3,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "doji",
+        "symbol": "TSLA",
+        "win_rate": 0.6129032258064516,
+        "total_trades": 32,
+        "oos_win_rate": 0.16666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.0664673057594205,
+        "period_consistency": 0.6,
+        "robustness_score": 50.6,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "TSLA",
+        "win_rate": 0.5294117647058824,
+        "total_trades": 17,
+        "oos_win_rate": 0.25,
+        "noise_robust": 1,
+        "noise_delta": -0.011230509097726271,
+        "period_consistency": 0.4,
+        "robustness_score": 41.5,
+        "confidence": "low"
+      }
+    ]
+  },
+  "QQQ": {
+    "best_strategy": "head_and_shoulders",
+    "robustness_score": 75.3,
+    "confidence": "medium",
+    "oos_win_rate": 0.6666666666666666,
+    "noise_robust": 0,
+    "updated": "2026-01-07T03:58:34.679748",
+    "all_scores": [
+      {
+        "strategy_name": "head_and_shoulders",
+        "symbol": "QQQ",
+        "win_rate": 0.8695652173913043,
+        "total_trades": 23,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 0,
+        "noise_delta": 0.045443929574991326,
+        "period_consistency": 1.0,
+        "robustness_score": 75.3,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "inverse_head_and_shoulders",
+        "symbol": "QQQ",
+        "win_rate": 0.7142857142857143,
+        "total_trades": 15,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.19431755608226198,
+        "period_consistency": 1.0,
+        "robustness_score": 65,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "QQQ",
+        "win_rate": 0.5714285714285714,
+        "total_trades": 28,
+        "oos_win_rate": 0.5555555555555555,
+        "noise_robust": 1,
+        "noise_delta": -0.03411788937707627,
+        "period_consistency": 0.6,
+        "robustness_score": 63.3,
+        "confidence": "medium"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "QQQ",
+        "win_rate": 0.75,
+        "total_trades": 17,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.2963792242043017,
+        "period_consistency": 0.6,
+        "robustness_score": 62.0,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "doji",
+        "symbol": "QQQ",
+        "win_rate": 0.6857142857142857,
+        "total_trades": 35,
+        "oos_win_rate": 0.44444444444444436,
+        "noise_robust": 1,
+        "noise_delta": -0.07195984931919608,
+        "period_consistency": 0.8,
+        "robustness_score": 59.3,
+        "confidence": "low"
+      }
+    ]
+  },
+  "META": {
+    "best_strategy": "hammer",
+    "robustness_score": 82.8,
+    "confidence": "high",
+    "oos_win_rate": 0.6666666666666666,
+    "noise_robust": 1,
+    "updated": "2026-01-07T03:59:23.137657",
+    "all_scores": [
+      {
+        "strategy_name": "hammer",
+        "symbol": "META",
+        "win_rate": 0.65,
+        "total_trades": 20,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.06734817309507435,
+        "period_consistency": 0.6,
+        "robustness_score": 82.8,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "head_and_shoulders",
+        "symbol": "META",
+        "win_rate": 0.7647058823529411,
+        "total_trades": 18,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": 0.019961703625274385,
+        "period_consistency": 0.8,
+        "robustness_score": 80.3,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "META",
+        "win_rate": 0.7307692307692306,
+        "total_trades": 27,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.07987002709224922,
+        "period_consistency": 0.8,
+        "robustness_score": 67.0,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "bearish_engulfing",
+        "symbol": "META",
+        "win_rate": 0.6666666666666665,
+        "total_trades": 18,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": 0.006902623607429215,
+        "period_consistency": 0.8,
+        "robustness_score": 55.3,
+        "confidence": "low"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "META",
+        "win_rate": 0.55,
+        "total_trades": 21,
+        "oos_win_rate": 0.5,
+        "noise_robust": 1,
+        "noise_delta": -0.01541184611360058,
+        "period_consistency": 0.6,
+        "robustness_score": 54.5,
+        "confidence": "low"
+      }
+    ]
+  },
+  "AMZN": {
+    "best_strategy": "head_and_shoulders",
+    "robustness_score": 95.3,
+    "confidence": "high",
+    "oos_win_rate": 0.6666666666666666,
+    "noise_robust": 1,
+    "updated": "2026-01-07T04:00:11.020915",
+    "all_scores": [
+      {
+        "strategy_name": "head_and_shoulders",
+        "symbol": "AMZN",
+        "win_rate": 0.875,
+        "total_trades": 24,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.05757516325149181,
+        "period_consistency": 1.0,
+        "robustness_score": 95.3,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "bullish_engulfing",
+        "symbol": "AMZN",
+        "win_rate": 0.5714285714285714,
+        "total_trades": 14,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.05453161523336969,
+        "period_consistency": 0.75,
+        "robustness_score": 82.7,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "hammer",
+        "symbol": "AMZN",
+        "win_rate": 0.5652173913043478,
+        "total_trades": 23,
+        "oos_win_rate": 0.6666666666666666,
+        "noise_robust": 1,
+        "noise_delta": -0.03628548897279538,
+        "period_consistency": 0.4,
+        "robustness_score": 73.6,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "doji",
+        "symbol": "AMZN",
+        "win_rate": 0.5666666666666667,
+        "total_trades": 31,
+        "oos_win_rate": 0.611111111111111,
+        "noise_robust": 1,
+        "noise_delta": -0.0011574588072530423,
+        "period_consistency": 0.6,
+        "robustness_score": 70.9,
+        "confidence": "high"
+      },
+      {
+        "strategy_name": "double_top",
+        "symbol": "AMZN",
+        "win_rate": 0.6896551724137931,
+        "total_trades": 29,
+        "oos_win_rate": 0.0,
+        "noise_robust": 1,
+        "noise_delta": -0.013579068657950777,
+        "period_consistency": 1.0,
+        "robustness_score": 64.5,
+        "confidence": "low"
+      }
+    ]
+  }
+}
