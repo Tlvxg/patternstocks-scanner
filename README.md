@@ -1,6 +1,6 @@
 # PatternStocks Bot
 
-A production-ready Telegram bot that automates chart pattern detection in US stocks. Save hours of daily scanning work with AI-powered pattern recognition.
+A production-ready Telegram bot that automates chart pattern detection in US stocks. Save hours of daily chart scanning with rule-based pattern detection.
 
 ## Features
 
@@ -16,8 +16,8 @@ A production-ready Telegram bot that automates chart pattern detection in US sto
 ### 1. Fork/Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/pattern-alert-bot.git
-cd pattern-alert-bot
+git clone https://github.com/Tlvxg/patternstocks-scanner.git
+cd patternstocks-scanner
 ```
 
 ### 2. Create Railway Project
